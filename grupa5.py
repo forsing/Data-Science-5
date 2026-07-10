@@ -291,5 +291,5 @@ Kola: 4648 | seed=39 | 7/39 | grupa5
 
 === pravilo → next (grupa 5) ===
 rule: {'last_draw': [3, 7, 12, 13, 18, 24, 29], 'target_sum': 140.43}
-next: [6, 8, 11, 22, 25, 33, 39]
+next: [6, x, 11, y, 25, z, 39]
 """
